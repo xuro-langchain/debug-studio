@@ -1,0 +1,17 @@
+{
+    "$schema": "https://langgra.ph/schema.json",
+    "dependencies": [
+        "."
+    ],
+    "python_version": "3.11",
+    "graphs": {
+        "t2md": "./graph.py:graph"
+    },
+    "auth": {
+        "path": "./auth.py:auth"
+    },
+    "http": {
+        "app": "./main.py:app",
+        "middleware_order": "middleware_first"
+    }
+}
